@@ -1,0 +1,99 @@
+:root {
+  --bs-dark-rgb: 17, 17, 17;
+  /* deep dark background */
+  --bs-body-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Custom color classes */
+.bg-dark-custom {
+  background-color: rgb(var(--bs-dark-rgb)) !important;
+}
+
+.text-gold {
+  color: #d4a017 !important;
+}
+
+/* Subtle letter spacing for uppercase label */
+.letter-spacing {
+  letter-spacing: 0.15em;
+}
+
+/* ----------------------------
+   GLOBAL FONT SIZE OVERRIDE
+----------------------------- */
+html,
+body {
+  font-size: 0.825rem !important;
+  /* ~14px base instead of Bootstrap’s default 16px */
+}
+
+/* make only THIS table header sticky */
+.sticky-header th {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+
+  /* must be a solid background or you'll "see through"
+     the header when it overlaps body rows while scrolling */
+  background-color: #f8f9fa; /* same as .table-light */
+  /* optional subtle divider so it looks pinned */
+  box-shadow: 0 1px 2px rgba(0,0,0,.05);
+}
+
+.navbar,
+.nav-link,
+.dropdown-menu,
+.dropdown-item,
+.modal,
+.btn,
+.form-control {
+  font-size: 0.85rem !important;
+}
+
+.table,
+th,
+td {
+  font-size: 0.82rem !important;
+}
+
+/* make only THIS table header sticky */
+.sticky-header th {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+
+  /* must be a solid background or you'll "see through"
+     the header when it overlaps body rows while scrolling */
+  background-color: #f8f9fa; /* same as .table-light */
+  /* optional subtle divider so it looks pinned */
+  box-shadow: 0 1px 2px rgba(0,0,0,.05);
+}
+
+.small {
+  font-size: 0.75rem !important;
+}
+
+.react-select__menu-portal {
+  z-index: 9999 !important;
+}
+
+
+
+/* .rc-bootstrap .rc-select-selector {
+  min-height: calc(1.5em + .75rem + 2px);
+  padding: .375rem .75rem;
+  border: 1px solid #ced4da;
+  border-radius: .375rem;
+  align-items: center;
+} */
+/* .rc-bootstrap.rc-select-focused .rc-select-selector {
+  border-color: #86b7fe;
+  box-shadow: 0 0 0 .25rem rgba(13,110,253,.25);
+} */
+/* .rc-bootstrap .rc-select-selection-search-input {
+  height: 100%;
+} */
+/* .rc-bootstrap .rc-select-selection-placeholder,
+.rc-bootstrap .rc-select-selection-item {
+  line-height: 1.5;
+} */
